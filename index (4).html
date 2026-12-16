@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="de"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eaf3f8"><meta name="description" content="Bewerbungsportfolio von Chaymae Qedada">
+<title>Chaymae Qedada | Bewerbungsportfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.hero-photo-wrap{position:relative;overflow:hidden}
+.hero-photo{display:block;width:100%;height:100%;min-height:420px;object-fit:cover;object-position:center 35%;border-radius:inherit}
+.hero-photo-wrap .note{z-index:2}
+.section-documents{margin-top:16px;padding-top:13px;border-top:1px solid rgba(35,55,68,.14)}
+.documents-label{margin:0 0 10px;font-size:.68rem;font-weight:800;letter-spacing:.12em;color:#607987}
+.pdf-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px}
+.pdf-link{display:flex;align-items:center;gap:10px;padding:10px 12px;color:inherit;text-decoration:none;background:rgba(255,255,255,.75);border:1px solid rgba(55,80,95,.13);border-radius:12px;transition:transform .2s ease,box-shadow .2s ease;min-width:0}
+.pdf-link:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(35,55,68,.09)}
+.pdf-icon{flex:0 0 auto;display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#e9f1f5;color:#395b6b;font-size:.65rem;font-weight:800}
+.pdf-link span:nth-child(2){display:flex;flex-direction:column;min-width:0;gap:2px}
+.pdf-link strong{font-size:.82rem;line-height:1.3}
+.pdf-link small{font-size:.72rem;color:#71818a}
+.pdf-arrow{margin-left:auto;color:#607987}
+.experience-gallery{margin-top:30px}
+.experience-gallery-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.experience-gallery-grid a{display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:16px;background:#e9eff2}
+.experience-gallery-grid img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;transition:transform .25s ease}
+.experience-gallery-grid a:hover img{transform:scale(1.015)}
+.timeline .section-documents{max-width:760px}
+.cert-grid .section-documents{grid-column:1/-1}
+.cert-grid .pdf-list{grid-template-columns:1fr}
+@media(max-width:760px){.hero-photo{min-height:340px}.experience-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pdf-list{grid-template-columns:1fr}}
+
+/* Photo gallery styled like the supplied reference portfolio */
+.experience-gallery-grid{
+  display:grid;
+  grid-template-columns:1.25fr 1fr 1fr;
+  grid-template-rows:repeat(2,220px);
+  gap:14px;
+  align-items:stretch;
+}
+.experience-gallery-grid a.gallery-photo{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-width:0;
+  min-height:0;
+  padding:10px;
+  overflow:hidden;
+  border-radius:5px;
+  background:#e9eff2;
+  cursor:zoom-in;
+  text-decoration:none;
+}
+.experience-gallery-grid a.gallery-photo-large{grid-row:span 2}
+.experience-gallery-grid a.gallery-photo img{
+  display:block;
+  width:100%;
+  height:100%;
+  max-height:none;
+  object-fit:contain;
+  object-position:center;
+  transition:transform .35s ease;
+}
+.experience-gallery-grid a.gallery-photo:hover img{transform:scale(1.025)}
+.experience-gallery-grid a.gallery-photo::after{
+  content:"";
+  position:absolute;
+  inset:auto 0 0;
+  height:58px;
+  background:linear-gradient(transparent,rgba(23,39,48,.72));
+  pointer-events:none;
+}
+.experience-gallery-grid .gallery-caption{
+  position:absolute;
+  z-index:1;
+  left:16px;
+  right:16px;
+  bottom:13px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:#fff;
+  font-size:11px;
+  letter-spacing:.02em;
+  text-shadow:0 1px 3px rgba(0,0,0,.2);
+}
+.experience-gallery-grid .gallery-caption b{
+  font-size:10px;
+  letter-spacing:.08em;
+}
+.experience-gallery-grid .gallery-caption i{
+  margin-left:auto;
+  font-style:normal;
+  font-size:17px;
+}
+@media(max-width:760px){
+  .experience-gallery-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-template-rows:repeat(3,minmax(190px,auto));
+    gap:10px;
+  }
+  .experience-gallery-grid a.gallery-photo-large{
+    grid-column:span 2;
+    grid-row:auto;
+    min-height:230px;
+  }
+  .experience-gallery-grid a.gallery-photo{min-height:190px;padding:8px}
+  .experience-gallery-grid .gallery-caption{left:11px;right:11px;bottom:10px;font-size:10px;gap:7px}
+}
+
+</style>
+</head><body>
+<header class="topbar"><a class="brand" href="#start"><span class="mark">CQ</span> Chaymae Qedada</a>
+<nav><a href="#profil">Profil</a><a href="#erfahrung">Erfahrung</a><a href="#bildung">Ausbildung</a><a href="#kompetenzen">Kompetenzen</a><a href="#zertifikate">Zertifikate</a></nav>
+<a class="contact-btn" href="mailto:chaymae.qedada1@gmail.com">Kontakt ↗</a></header>
+<main id="start">
+<section class="hero wrap"><div><p class="eyebrow">BEWERBUNGSPORTFOLIO</p><h1>Offen für Neues.<br><em>Stark im Kontakt.</em></h1>
+<p class="lead">Ich verbinde praktische Erfahrung im Verkauf und E-Commerce mit Freude an Kommunikation, digitalem Arbeiten und kontinuierlichem Lernen.</p>
+<div class="actions"><a class="button dark" href="#erfahrung">Profil entdecken ↓</a><a class="simple-link" href="mailto:chaymae.qedada1@gmail.com">chaymae.qedada1@gmail.com ↗</a></div>
+<div class="highlights"><div><b>B2</b><span>Deutsch</span></div><div><b>C1</b><span>Englisch</span></div><div><b>B1</b><span>Französisch</span></div><div><b>B</b><span>Führerschein</span></div></div></div>
+<div class="art hero-photo-wrap">
+<img class="hero-photo" src="https://i.ibb.co/XM6Bx3Z/Foto-lab-Chaymae-Qedada-jpeg2.jpg" alt="Porträtfoto von Chaymae Qedada">
+<div class="note">✦ <span><b>Motiviert & lernbereit</b><small>Kommunikativ · zuverlässig · engagiert</small></span></div>
+<small class="art-caption">CHAYMAE QEDADA · PORTFOLIO</small></div></section>
+<section class="band"><div class="wrap"><p class="eyebrow">MEINE HALTUNG</p><h2>Gute Zusammenarbeit beginnt mit <em>Neugier und Aufmerksamkeit.</em></h2></div></section>
+<section class="section wrap" id="profil"><div class="heading"><div><p class="eyebrow">01 / ÜBER MICH</p><h2>Ein kurzer Einblick<br>in mein Profil.</h2></div><p>Praktische Erfahrung, digitale Interessen und Freude an Kommunikation.</p></div>
+<div class="profile"><div class="prose"><p>Ich bin Chaymae Qedada aus Marokko und verfüge über mehr als ein Jahr praktische Erfahrung im Verkauf und Kundenservice. Ich bin sowohl im persönlichen als auch im telefonischen Kundenkontakt sicher. Mein Profil verbindet ausgeprägte Kommunikationsfähigkeiten, eine strukturierte und kundenorientierte Arbeitsweise sowie ein hohes Maß an Teamfähigkeit und Verantwortungsbewusstsein.</p>
+<p>Deutsch spreche ich auf B2-Niveau und erweitere meine Kenntnisse derzeit selbstständig auf C1-Niveau. Englisch beherrsche ich auf C1-Niveau.</p>
+<a class="simple-link" href="mailto:chaymae.qedada1@gmail.com">Lassen Sie uns sprechen ↗</a></div>
+<aside class="contact-card"><p class="eyebrow">KONTAKT & DETAILS</p>
+<div><small>E-Mail</small><b><a href="mailto:chaymae.qedada1@gmail.com">chaymae.qedada1@gmail.com</a></b></div>
+<div><small>Telefon</small><b><a href="tel:+4915510718147">+49 155 10718147</a></b></div>
+<div><small>Adresse</small><b>Hölkeskampring 87,<br>44625 Herne, Deutschland</b></div>
+<div><small>Geboren</small><b>19. Dezember 2005</b></div><div><small>Führerschein</small><b>Klasse B</b></div></aside></div></section>
+<section class="tinted section" id="erfahrung"><div class="wrap"><div class="heading"><div><p class="eyebrow">02 / BERUFSERFAHRUNG</p><h2>Erfahrung, die<br>weiterbringt.</h2></div></div><div class="cards">
+
+<article class="experience"><div class="meta"><span>FREIBERUFLICH · E-COMMERCE</span><b>OKTOBER 2025 – JULI 2026</b></div><h3>Freiberufliche Verkäuferin im E-Commerce</h3><p class="company">Facebook Marketplace · Fes, Marokko</p><ul><li>Produkte auf Online-Verkaufsplattformen verwalten und präsentieren.</li><li>Produktanzeigen erstellen und regelmäßig pflegen.</li><li>Kundenanfragen und Bestellungen bearbeiten.</li><li>Produktinformationen und Preise organisieren.</li></ul></article>
+<article class="experience"><div class="meta"><span>PRAKTIKUM · VERKAUF</span><b>JUNI – AUGUST 2025</b></div><h3>Verkaufsmitarbeiterin</h3><p class="company">Batteries Nordiques GmbH · Tanger, Marokko</p><ul><li>Kunden empfangen, betreuen und bei Fragen unterstützen.</li><li>Kassiervorgänge und Verkaufsabschlüsse durchführen.</li><li>Zur Kundenbindung und Neukundengewinnung beitragen.</li><li>Telefonische Kundenbetreuung und Terminverwaltung übernehmen.</li><li>Lagerbestände prüfen und Lieferungen entgegennehmen.</li></ul><div class="section-documents"><p class="documents-label">PRAKTIKUMSNACHWEISE</p><div class="pdf-list"><a class="pdf-link" href="https://drive.google.com/file/d/1w9EihY4SnD3rM0-2EnAHR8Sbj08ZJrMU/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="pdf-icon">PDF</span><span><strong>Praktikumsbescheinigung</strong><small>Original</small></span><span class="pdf-arrow">↗</span></a><a class="pdf-link" href="https://drive.google.com/file/d/1zdoaVRQ1Rfyi6MiBEKAmfWc5qcHpTpYN/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="pdf-icon">PDF</span><span><strong>Praktikumsbescheinigung</strong><small>Deutsche Übersetzung</small></span><span class="pdf-arrow">↗</span></a></div></div></article>
+<article class="experience"><div class="meta"><span>PRAKTIKUM · UNTERRICHTSASSISTENZ</span><b>DEZEMBER 2023 – JANUAR 2024*</b></div><h3>Assistentin der Lehrkraft</h3><p class="company">TalkToday Zentrum · Fes, Marokko</p><ul><li>Bei der Organisation des täglichen Unterrichts unterstützen.</li><li>Kleinere Veranstaltungen und Aktivitäten planen und durchführen.</li><li>Mit Lehrkräften und Teilnehmern zusammenarbeiten.</li></ul><div class="section-documents"><p class="documents-label">PRAKTIKUMSNACHWEIS</p><div class="pdf-list"><a class="pdf-link" href="https://drive.google.com/file/d/1n9ktbiuq3OjQtOVQPEW_2uORwjmzfoQw/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="pdf-icon">PDF</span><span><strong>Praktikumsbescheinigung</strong><small>Englisches Original</small></span><span class="pdf-arrow">↗</span></a></div></div></article>
+</div><div class="experience-gallery">
+<p class="documents-label">EINBLICKE IN MEINE BERUFSERFAHRUNG</p>
+<div class="experience-gallery-grid">
+<a class="gallery-photo gallery-photo-large" href="https://i.ibb.co/6RPkRgXN/Whats-App-Image-2026-12-15-at-9-16-42-PM-1.jpg" data-lightbox-src="https://i.ibb.co/6RPkRgXN/Whats-App-Image-2026-12-15-at-9-16-42-PM-1.jpg" aria-label="Foto 1 vergrößern"><img src="https://i.ibb.co/6RPkRgXN/Whats-App-Image-2026-12-15-at-9-16-42-PM-1.jpg" alt="Einblick in die Berufserfahrung – Bild 1"><span class="gallery-caption"><b>01</b>Praktischer Einblick<i>↗</i></span></a>
+<a class="gallery-photo" href="https://i.ibb.co/jFnNLb4/Whats-App-Image-2026-12-15-at-9-16-42-PM.jpg" data-lightbox-src="https://i.ibb.co/jFnNLb4/Whats-App-Image-2026-12-15-at-9-16-42-PM.jpg" aria-label="Foto 2 vergrößern"><img src="https://i.ibb.co/jFnNLb4/Whats-App-Image-2026-12-15-at-9-16-42-PM.jpg" alt="Einblick in die Berufserfahrung – Bild 2"><span class="gallery-caption"><b>02</b>Arbeit im Alltag<i>↗</i></span></a>
+<a class="gallery-photo" href="https://i.ibb.co/5DGPbQ0/Whats-App-Image-2026-12-15-at-9-31-06-PM.jpg" data-lightbox-src="https://i.ibb.co/5DGPbQ0/Whats-App-Image-2026-12-15-at-9-31-06-PM.jpg" aria-label="Foto 3 vergrößern"><img src="https://i.ibb.co/5DGPbQ0/Whats-App-Image-2026-12-15-at-9-31-06-PM.jpg" alt="Einblick in die Berufserfahrung – Bild 3"><span class="gallery-caption"><b>03</b>Berufliche Erfahrung<i>↗</i></span></a>
+<a class="gallery-photo" href="https://i.ibb.co/nxXxgzF/Whats-App-Image-2026-12-15-at-9-18-18-PM.jpg" data-lightbox-src="https://i.ibb.co/nxXxgzF/Whats-App-Image-2026-12-15-at-9-18-18-PM.jpg" aria-label="Foto 4 vergrößern"><img src="https://i.ibb.co/nxXxgzF/Whats-App-Image-2026-12-15-at-9-18-18-PM.jpg" alt="Einblick in die Berufserfahrung – Bild 4"><span class="gallery-caption"><b>04</b>Einblick vor Ort<i>↗</i></span></a>
+<a class="gallery-photo" href="https://i.ibb.co/XZfWmZVt/Whats-App-Image-2026-12-15-at-9-31-06-PM-1.jpg" data-lightbox-src="https://i.ibb.co/XZfWmZVt/Whats-App-Image-2026-12-15-at-9-31-06-PM-1.jpg" aria-label="Foto 5 vergrößern"><img src="https://i.ibb.co/XZfWmZVt/Whats-App-Image-2026-12-15-at-9-31-06-PM-1.jpg" alt="Einblick in die Berufserfahrung – Bild 5"><span class="gallery-caption"><b>05</b>Weitere Eindrücke<i>↗</i></span></a>
+</div></div></div></section>
+
+<section class="section wrap" id="bildung"><div class="heading"><div><p class="eyebrow">03 / AUSBILDUNG</p><h2>Mein bisheriger<br>Lernweg.</h2></div></div>
+<div class="timeline"><article><b class="year">2023 – 2026</b><div><h3>B.A. in Applied English Studies</h3><p class="company">Universität Sidi Mohamed Ben Abdellah · Fes, Marokko</p><ul><li>Während meines dreijährigen Studiums habe ich fundierte Kenntnisse der englischen Sprache und Literatur erworben und meine Fähigkeiten im akademischen Schreiben, in der Recherche, im kritischen Denken und in der Textanalyse weiterentwickelt. Darüber hinaus konnte ich meine mündlichen Kommunikations- und Präsentationsfähigkeiten stärken und Soft Skills wie Teamarbeit, Zeitmanagement und öffentliches Sprechen gezielt ausbauen. Weitere Schwerpunkte: Medien und Kommunikation, Business English, Englisch für Diplomatie und internationale Organisationen, Forschungsmethodik, pädagogische Psychologie und unternehmerisches Denken</li></ul><div class="section-documents"><p class="documents-label">BACHELOR-NACHWEISE</p><div class="pdf-list"><a class="pdf-link" href="https://drive.google.com/file/d/1kO1A8jijnVdKaMWBu4BkCsvQbQJao0nl/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="pdf-icon">PDF</span><span><strong>Bachelorabschluss</strong><small>Original</small></span><span class="pdf-arrow">↗</span></a><a class="pdf-link" href="https://drive.google.com/file/d/1xAFyGh6DBoDipZxJaYSA3T9K0f2g6j9Z/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="pdf-icon">PDF</span><span><strong>Bachelorabschluss</strong><small>Deutsche Übersetzung</small></span><span class="pdf-arrow">↗</span></a><a class="pdf-link" href="https://drive.google.com/file/d/11PUSrZs3oZCWN23v0xssxcdWbRG3JdDf/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="pdf-icon">PDF</span><span><strong>Bachelor-Notenübersicht</strong><small>Original</small></span><span class="pdf-arrow">↗</span></a><a class="pdf-link" href="https://drive.google.com/file/d/1CJjhs-fUum4mftmn7vfMCY9vUgOfJgBM/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="pdf-icon">PDF</span><span><strong>Bachelor-Notenübersicht</strong><small>Deutsche Übersetzung</small></span><span class="pdf-arrow">↗</span></a></div></div></div></article>
+<article><b class="year">2022 – 2023</b><div><h3>Abitur in Physikwissenschaften</h3><p class="company">Gymnasium Ibn Rochd · Fes, Marokko</p><p>Erfolgreicher Abschluss des Abiturs mit Schwerpunkt Physikwissenschaften, umfassende Kenntnisse in Mathematik, Physik und wissenschaftlichem Arbeiten. Vorbereitung auf weiterführende akademische Studien.</p><div class="section-documents"><p class="documents-label">ABITUR-NACHWEISE</p><div class="pdf-list"><a class="pdf-link" href="https://drive.google.com/file/d/1ccaw0zf1CmDhSIQt3kTzJsDCajp2Fcsq/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="pdf-icon">PDF</span><span><strong>Abiturzeugnis</strong><small>Original</small></span><span class="pdf-arrow">↗</span></a><a class="pdf-link" href="https://drive.google.com/file/d/1TJlpYcJJ8w9k1ZvlJ9k76v7uF0ysddHQ/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="pdf-icon">PDF</span><span><strong>Abiturzeugnis</strong><small>Deutsche Übersetzung</small></span><span class="pdf-arrow">↗</span></a><a class="pdf-link" href="https://drive.google.com/file/d/1LJ9NAn6yYTG6-hpphC8Fbab-XAW2Znqw/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="pdf-icon">PDF</span><span><strong>Abitur-Notenübersicht</strong><small>Original</small></span><span class="pdf-arrow">↗</span></a><a class="pdf-link" href="https://drive.google.com/file/d/1W_y8JcdNEFCvsBsbkmCtRIuMuWvAm8oW/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="pdf-icon">PDF</span><span><strong>Abitur-Notenübersicht</strong><small>Deutsche Übersetzung</small></span><span class="pdf-arrow">↗</span></a></div></div></div></article></div></section>
+
+<section class="tinted section" id="kompetenzen"><div class="wrap"><div class="heading"><div><p class="eyebrow">04 / KENNTNISSE</p><h2>Was ich<br>mitbringe.</h2></div></div><div class="skill-grid">
+<article class="skill"><span class="symbol">✦</span><h3>Sprachen</h3><div class="language"><span>Arabisch</span><b>Muttersprache</b></div><div class="language"><span>Englisch</span><b>C1</b></div><div class="language"><span>Deutsch</span><b>B2</b></div><div class="language"><span>Französisch</span><b>B1</b></div></article>
+<article class="skill"><span class="symbol">⌘</span><h3>Digitale Kenntnisse</h3><ul><li>MS Office: Word, Excel, PowerPoint</li><li>Visual Studio Code (VS Code)</li><li>HTML, CSS, JavaScript (Grundkenntnisse)</li><li>Canva und Adobe Photoshop</li></ul></article>
+<article class="skill"><span class="symbol">✦</span><h3>Persönliche Stärken</h3><ul><li>Teamarbeit und Verantwortungsbewusstsein</li><li>Zuverlässigkeit</li><li>Lernbereitschaft</li><li>Belastbarkeit</li></ul></article></div></div></section>
+
+<section class="section wrap" id="zertifikate"><div class="heading"><div><p class="eyebrow">05 / ZERTIFIKATE</p><h2>Weiterbildung und<br>Zusatzqualifikationen.</h2></div></div><div class="cert-grid"><article><small>SPRACHE</small><h3>Goethe-Zertifikat B2</h3><p>19. Dezember 2025</p><div class="section-documents"><p class="documents-label">ZERTIFIKAT</p><div class="pdf-list"><a class="pdf-link" href="https://drive.google.com/file/d/1ayxO9G-RTg6rs28ssrTxBYl9HMnGqE-T/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="pdf-icon">PDF</span><span><strong>Goethe-Zertifikat B2</strong><small>Deutsch</small></span><span class="pdf-arrow">↗</span></a></div></div></article><article><small>DIGITAL MARKETING</small><h3>Google Digital Marketing & E-commerce</h3><p>Coursera · 3. Dezember 2025</p><div class="section-documents"><p class="documents-label">ZERTIFIKAT</p><div class="pdf-list"><a class="pdf-link" href="https://drive.google.com/file/d/1tLEMmjkAJy4Z5Ck9-RWWCxEBd7SHz0oO/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="pdf-icon">PDF</span><span><strong>Google Digital Marketing & E-commerce</strong><small>Coursera</small></span><span class="pdf-arrow">↗</span></a></div></div></article><article><small>VERTRIEB</small><h3>Inbound Sales</h3><p>HubSpot Academy · 24. September 2025</p><div class="section-documents"><p class="documents-label">ZERTIFIKAT</p><div class="pdf-list"><a class="pdf-link" href="https://drive.google.com/file/d/1EHZfHuVkb2pOHPMMSGihCUMscvURB45u/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="pdf-icon">PDF</span><span><strong>Inbound Sales</strong><small>HubSpot Academy</small></span><span class="pdf-arrow">↗</span></a></div></div></article><article><small>ANALYTICS</small><h3>Google Analytics Certification</h3><p>Google Analytics · 17. August 2025</p><div class="section-documents"><p class="documents-label">ZERTIFIKAT</p><div class="pdf-list"><a class="pdf-link" href="https://drive.google.com/file/d/1bxe0uUyGtwCq9Q-CZo7tTOU0-iBRQf-l/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="pdf-icon">PDF</span><span><strong>Google Analytics Certification</strong><small>Google Analytics</small></span><span class="pdf-arrow">↗</span></a></div></div></article></div></section>
+
+<section class="closing"><div class="wrap"><p class="eyebrow">VIELEN DANK FÜR IHRE ZEIT</p><h2>Ich freue mich darauf,<br><em>Sie kennenzulernen.</em></h2><a class="button light" href="mailto:chaymae.qedada1@gmail.com">Kontakt aufnehmen ↗</a></div></section>
+</main><footer><div class="wrap"><span>© 2027 Chaymae Qedada</span><span>Mit Motivation und Engagement.</span><a href="#start">Nach oben ↑</a></div></footer>
+<div class="photo-lightbox" id="photoLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Foto vergrößert">
+  <button class="lightbox-close" type="button" aria-label="Foto schließen">×</button>
+  <img class="lightbox-image" src="" alt="">
+</div>
+<style>
+.photo-lightbox{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(12,20,26,.94);cursor:zoom-out}
+.photo-lightbox.is-open{display:flex}
+.photo-lightbox .lightbox-image{display:block;max-width:96vw;max-height:92vh;width:auto;height:auto;object-fit:contain;box-shadow:0 12px 50px rgba(0,0,0,.35);cursor:default}
+.lightbox-close{position:absolute;top:14px;right:20px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:32px;line-height:1;cursor:pointer}
+.lightbox-close:hover{background:rgba(255,255,255,.28)}
+@media(max-width:600px){.photo-lightbox{padding:12px}.photo-lightbox .lightbox-image{max-width:96vw;max-height:88vh}.lightbox-close{top:8px;right:10px}}
+</style>
+<script>
+(() => {
+  const overlay = document.getElementById('photoLightbox');
+  if (!overlay) return;
+  const enlarged = overlay.querySelector('.lightbox-image');
+  const closeButton = overlay.querySelector('.lightbox-close');
+
+  function closeLightbox() {
+    overlay.classList.remove('is-open');
+    overlay.setAttribute('aria-hidden', 'true');
+    enlarged.src = '';
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('.experience-gallery-grid a[data-lightbox-src]').forEach((photo) => {
+    photo.addEventListener('click', (event) => {
+      event.preventDefault();
+      const image = photo.querySelector('img');
+      enlarged.src = photo.dataset.lightboxSrc;
+      enlarged.alt = image ? image.alt : 'Vergrößertes Foto';
+      overlay.classList.add('is-open');
+      overlay.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      closeButton.focus();
+    });
+  });
+
+  closeButton.addEventListener('click', closeLightbox);
+  overlay.addEventListener('click', (event) => {
+    if (event.target === overlay) closeLightbox();
+  });
+  enlarged.addEventListener('click', (event) => event.stopPropagation());
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && overlay.classList.contains('is-open')) closeLightbox();
+  });
+})();
+</script>
+
+</body></html>
